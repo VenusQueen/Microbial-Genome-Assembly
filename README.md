@@ -36,6 +36,6 @@ The [FASTA statistics utility](scripts/assembly_stats.py) computes contig count,
 python scripts/assembly_stats.py assembly.fasta
 ```
 
-A synthetic fixture is included for demonstration. This is a documented coursework portfolio, not a validated end-to-end assembly pipeline. Original sequencing data and assembly outputs are not included.
+
 
 [Research website](https://venusqueen.github.io/) · [Genome Assembly Algorithms](https://github.com/VenusQueen/Genome-Assembly-Algorithms)
